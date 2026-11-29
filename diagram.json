@@ -1,0 +1,34 @@
+{
+	"version": 1,
+	"author": "PlatformIO Setup",
+	"editor": "wokwi",
+	"parts": [
+		{
+			"type": "board-esp32-s3-devkitc-1",
+			"id": "esp",
+			"top": 0,
+			"left": 0,
+			"attrs": {}
+		},
+		{
+			"type": "wokwi-ili9341",
+			"id": "lcd1",
+			"top": -40,
+			"left": 220,
+			"attrs": {}
+		}
+	],
+	"connections": [
+		[ "esp:TX", "$serialMonitor:RX", "", [] ],
+		[ "esp:RX", "$serialMonitor:TX", "", [] ],
+		[ "esp:3V3", "lcd1:VCC", "red", [ "v0" ] ],
+		[ "esp:3V3", "lcd1:LED", "red", [ "v0" ] ],
+		[ "esp:GND.1", "lcd1:GND", "black", [ "v0" ] ],
+		[ "esp:11", "lcd1:MOSI", "green", [ "v0" ] ],
+		[ "esp:12", "lcd1:SCK", "yellow", [ "v0" ] ],
+		[ "esp:10", "lcd1:CS", "blue", [ "v0" ] ],
+		[ "esp:9", "lcd1:D/C", "purple", [ "v0" ] ],
+		[ "esp:14", "lcd1:RST", "orange", [ "v0" ] ]
+	],
+	"dependencies": {}
+}

@@ -1,6 +1,8 @@
 # OBD2 and CAN-BUS Graphic Telemetry Display
 This is a work-in-progress graphical display that shows live OBD2 data pulled from k-line or CAN-bus from a standard OBD2 port. **WORK IN PROGRESS, SOME FEATURES REQUIRE ADDITIONAL DATA i.e. MANUFACTURER SPECIFIC CAN MESSAGES/DBC FILES**
 
+![screenshot_examples](docs/screenshots/screenshot_both.png)
+
 
 # WORKING
 
@@ -30,7 +32,7 @@ This is a work-in-progress graphical display that shows live OBD2 data pulled fr
 
 -SD updating/storage of DBC files
 
--Including pre rendered themes and splash screens
+-Including pre-rendered themes and splash screens
 
 # Required Hardware
 
@@ -49,5 +51,6 @@ This is a work-in-progress graphical display that shows live OBD2 data pulled fr
 -Dupont connectors (male + female, various sizes)
 
 -Heat-set inserts
+
 -M3 allen head screws
 

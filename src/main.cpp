@@ -1027,8 +1027,7 @@ static void showSplash() {
 
 // ---------------- Page 2: graphic ----------------
 // Everything here is positioned in absolute screen pixels, measured from the 320x480
-// background image (header strip removed, so nothing is offset any more).
-// Each dynamic piece lives in a small sprite that is first re-filled from the background
+// background image.Each dynamic piece lives in a small sprite that is first re-filled from the background
 // image, drawn on, then pushed opaque -- so the art stays intact and nothing flickers.
 static bool gDirty = true;
 
@@ -1039,7 +1038,7 @@ static const Region RG_RPM = { 180, 321, 200,  38 };   // right of the "RPM" lab
 static const Region RG_AFR = { 190, 432, 200,  38 };   // right of the "AFR" label
 static const Region RG_BAR = { 20, 280, 280,  22 };   // throttle bar: fills the black horizontal bar mid-screen
 
-// Boost arc: same center/radii as before. Start angle 50, end angle shortened from 310 to 292
+// Boost arc: end angle shortened from 310 to 292
 // so the arc's end stops just short of the red/black box glow.
 #define BOOST_A0 50
 #define BOOST_A1 292

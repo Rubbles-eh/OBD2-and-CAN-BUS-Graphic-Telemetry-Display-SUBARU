@@ -48,7 +48,7 @@ This is a work-in-progress graphical display that shows live OBD2 data pulled fr
 
 -LED's x3 (green, yellow, red)
 
--Dupont connectors (male + female, various sizes)
+-Dupont connectors (male + female, various sizes) OR female USB 2.0 type-C connectors (4pin)
 
 -Heat-set inserts
 

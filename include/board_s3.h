@@ -39,7 +39,7 @@
 #define CAN_RX_PIN 39
 
 // --- App options ---
-#define DEMO_MODE    1    // 0 = real CAN, 1 = simulated data
+#define DEMO_MODE    0    // 0 = real CAN, 1 = simulated data
 #define SPRITE_DEPTH 16   // PSRAM available -> full 16-bit sprites
 
 // Fonts used by the UI

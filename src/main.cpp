@@ -110,7 +110,7 @@ static void bootSet(const char* msg, int pct) { bootMsg = msg; bootPct = pct; }
 #define SPI_TOUCH_FREQUENCY  2500000
 #endif
 #ifndef DEMO_MODE
-#define DEMO_MODE    1      // 1 = simulated data, CAN disabled (layout testing)
+#define DEMO_MODE    0     // 1 = simulated data, CAN disabled (layout testing)
 #endif
 #ifndef SPRITE_DEPTH
 #define SPRITE_DEPTH 16     // use 8 on boards without PSRAM (plain ESP32 / CYD)

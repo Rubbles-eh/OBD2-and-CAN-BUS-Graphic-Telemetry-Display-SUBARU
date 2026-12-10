@@ -37,9 +37,9 @@
 // ---------------- Orientation ----------------
 // Sensor axis index: 0=X 1=Y 2=Z. Flip a sign if the dot moves the wrong way.
 // Dot follows the car's acceleration vector: accelerating = up, right turn = right.
-#define GF_AXIS_LAT       0
-#define GF_AXIS_LON       1
-#define GF_SIGN_LAT       (+1)
+#define GF_AXIS_LAT       1
+#define GF_AXIS_LON       2
+#define GF_SIGN_LAT       (-1)
 #define GF_SIGN_LON       (+1)
 
 // ---------------- Tuning ----------------

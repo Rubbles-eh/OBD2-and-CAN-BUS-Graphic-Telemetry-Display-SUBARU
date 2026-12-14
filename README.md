@@ -1,4 +1,4 @@
-# OBD2 and CAN-BUS Graphic Telemetry Display
+# OBD2 and CAN-BUS Graphic Telemetry Display BETA
 This is a work-in-progress graphical display that shows live OBD2 data pulled from k-line or CAN-bus from a standard OBD2 port. **WORK IN PROGRESS, SOME FEATURES REQUIRE ADDITIONAL DATA i.e. MANUFACTURER SPECIFIC CAN MESSAGES/DBC FILES**
 
 ![screenshot_examples](docs/screenshots/screenshot_both.png)
